@@ -1,5 +1,7 @@
 # AI-Based Smart Interviewer (ConfidAI)
 
+[![Frontend Static & Syntax Checks](https://github.com/sharanrenukeshbharmshetty/AI-Based-Smart-Interviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/sharanrenukeshbharmshetty/AI-Based-Smart-Interviewer/actions/workflows/ci.yml)
+
 **ConfidAI** is a browser-based AI Interview Companion designed to simulate technical and HR interviews, build communication confidence, and provide immediate performance feedback.
 
 ## Features
