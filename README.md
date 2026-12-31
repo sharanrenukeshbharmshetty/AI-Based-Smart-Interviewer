@@ -33,3 +33,9 @@ Because ConfidAI is a static frontend application, you can run it directly in an
    python -m http.server 8000
    ```
    Then visit `http://localhost:8000`.
+
+## Notes & Browser Support
+
+- **Guest Access:** Click **Continue as Guest** on the login screen to jump directly into domain selection without creating an account.
+- **Voice Features:** Uses the browser Web Speech API (`window.speechSynthesis` and speech recognition); modern Chromium-based browsers (Chrome/Edge) provide the most consistent microphone support.
+- **CI Checks:** GitHub Actions (`.github/workflows/ci.yml`) validates required static assets and runs `node --check` on `app.js` and `questions.js`.
